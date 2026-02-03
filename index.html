@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Credentialing Services for Aspire Dentistry | Capline</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .cta-button {
+            background: #07AFFA;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: #0E60AC;
+        }
+
+        .cta-button-secondary {
+            background: #183B56;
+        }
+
+        .cta-button-secondary:hover {
+            background: #0E60AC;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #07AFFA 0%, #183B56 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .stats {
+            background: #f9fafb;
+            padding: 60px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 48px;
+            color: #07AFFA;
+            margin-bottom: 10px;
+        }
+
+        .stat-item p {
+            font-size: 18px;
+            color: #6b7280;
+        }
+
+        .benefits {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #183B56;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #6b7280;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .benefit-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #1f2937;
+        }
+
+        .benefit-card p {
+            color: #6b7280;
+            line-height: 1.7;
+        }
+
+        .process {
+            background: #f9fafb;
+            padding: 80px 0;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: #07AFFA;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .step h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1f2937;
+        }
+
+        .step p {
+            color: #6b7280;
+        }
+
+        .testimonials {
+            padding: 80px 0;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #4b5563;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: #07AFFA;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .author-info h4 {
+            font-size: 16px;
+            color: #1f2937;
+        }
+
+        .author-info p {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #07AFFA 0%, #183B56 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        footer {
+            background: #183B56;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+        }
+
+        .contact-info a {
+            color: #07AFFA;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-button {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://www.caplinehealthcaremanagement.com/wp-content/uploads/2025/04/CHM.svg" alt="Capline Healthcare Management">
+                </div>
+                <a href="#contact" class="cta-button">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Streamline Credentialing for Aspire Dentistry</h1>
+            <p>Fast, compliant credentialing services designed specifically for dental practices. Get your dentists and hygienists approved faster with insurance payers.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="cta-button">Schedule a Consultation</a>
+                <a href="#benefits" class="cta-button cta-button-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>45</h3>
+                    <p>Days Average Credentialing Time</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99.8%</h3>
+                    <p>First-Time Approval Rate</p>
+                </div>
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Dental Practices Served</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Dedicated Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Aspire Dentistry Should Partner With Us</h2>
+            <p class="section-subtitle">We handle the complexity of dental credentialing so you can focus on patient care and expanding your practice locations.</p>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fast-Track Dental Credentialing</h3>
+                    <p>Get your dentists credentialed with major dental insurance payers in 45-60 days, not 90-120 days. Start billing faster across all Aspire locations.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Multi-Location Expertise</h3>
+                    <p>We specialize in credentialing for dental groups with multiple locations. Seamlessly manage provider credentials across all Aspire Dentistry offices.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📋</div>
+                    <h3>Dental Insurance Specialists</h3>
+                    <p>Expert knowledge of Delta Dental, Cigna, MetLife, Guardian, and all major dental insurance payer requirements and processes.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Secure & Confidential</h3>
+                    <p>HIPAA-compliant systems and processes protect sensitive provider information at every step.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Maximize Revenue</h3>
+                    <p>Reduce overhead and eliminate credentialing delays that cost you money. Get your providers billing in-network faster at every location.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Dedicated Account Manager</h3>
+                    <p>A single point of contact for all Aspire Dentistry locations with proactive communication and real-time status updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h2 class="section-title">Our Simple 4-Step Process</h2>
+            <p class="section-subtitle">From onboarding to approval, we make credentialing effortless.</p>
+
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Discovery Call</h3>
+                    <p>We learn about Aspire Dentistry's locations, providers, and insurance panel needs.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Provider Onboarding</h3>
+                    <p>We collect licenses, DEA, malpractice, and dental-specific credentials for each provider.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Payer Submissions</h3>
+                    <p>We submit to Delta Dental, Cigna, MetLife, and all target dental insurance networks.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Ongoing Support</h3>
+                    <p>We monitor all locations, track expirations, and handle re-credentialing proactively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p class="testimonial-text">"Capline helped us credential 12 new dentists across our 8 locations in under 60 days. We started generating revenue 40% faster than with our previous process."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">KR</div>
+                        <div class="author-info">
+                            <h4>Karen Rodriguez</h4>
+                            <p>VP of Operations, Pacific Dental Group</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">"Their expertise with dental insurance payers is exceptional. They navigated Delta Dental's requirements perfectly and kept us informed throughout."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DW</div>
+                        <div class="author-info">
+                            <h4>Dr. David Williams</h4>
+                            <p>Chief Dental Officer, Bright Smile Dental Partners</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">"We eliminated two full-time credentialing positions and reduced our credentialing costs by 35%. Capline's service has been a game-changer for our DSO."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MT</div>
+                        <div class="author-info">
+                            <h4>Michael Thompson</h4>
+                            <p>CFO, Smile Solutions Dental Group</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2>Ready to Partner with Aspire Dentistry?</h2>
+            <p>Schedule a consultation to discuss how we can streamline credentialing across all your dental locations.</p>
+            <div class="hero-buttons">
+                <a href="mailto:sales@capline.com" class="cta-button">Contact Sales</a>
+                <a href="tel:+1-800-555-0100" class="cta-button cta-button-secondary">Call: (800) 555-0100</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Capline Credentialing Services. All rights reserved.</p>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:sales@capline.com">sales@capline.com</a></p>
+                <p>Phone: <a href="tel:+1-800-555-0100">(800) 555-0100</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
